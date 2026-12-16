@@ -14,7 +14,7 @@ The demo dashboard can add, edit, and delete fictional results and manage examin
 
 ## Deploy on GitHub Pages
 
-In the repository, open **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save. GitHub Pages will publish `index.html` at the Pages URL shown in those settings.
+The included GitHub Actions workflow deploys the site on every push to `main`. Once the workflow completes, open **Settings → Pages** to find the public site URL. You can also run the workflow manually from the repository's **Actions** tab.
 
 ## Privacy and security
 
